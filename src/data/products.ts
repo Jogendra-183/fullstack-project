@@ -1,0 +1,141 @@
+import type { Product, Collective } from "@/types";
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 1,
+    name: "Artisanal Mango Pickle",
+    category: "Processed Foods",
+    price: 240,
+    unit: "jar",
+    seller: "Durga Collective",
+    region: "Andhra",
+    rating: 4.9,
+    stock: 142,
+    organic: true,
+    trending: true,
+    image:
+      "https://images.unsplash.com/photo-1601050638917-3f309a8041d8?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 2,
+    name: "Sun-Dried Tomato Pesto",
+    category: "Processed Foods",
+    price: 350,
+    unit: "jar",
+    seller: "Hilltop Preserves",
+    region: "Himachal",
+    rating: 4.7,
+    stock: 12,
+    organic: true,
+    trending: false,
+    image:
+      "https://images.unsplash.com/photo-1516900448138-898720b936c7?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 3,
+    name: "Cold-Pressed Neem Oil",
+    category: "Wellness",
+    price: 450,
+    unit: "bottle",
+    seller: "EcoAgri Solutions",
+    region: "Karnataka",
+    rating: 4.8,
+    stock: 85,
+    organic: true,
+    trending: true,
+    image:
+      "https://images.unsplash.com/photo-1615485290382-441e4d0c9cb5?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 4,
+    name: "Heritage Grain Mix",
+    category: "Grains",
+    price: 180,
+    unit: "kg",
+    seller: "Anjali Farms",
+    region: "Kerala",
+    rating: 4.6,
+    stock: 234,
+    organic: true,
+    trending: false,
+    image:
+      "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 5,
+    name: "Wild Honey",
+    category: "Natural",
+    price: 520,
+    unit: "jar",
+    seller: "Forest Collective",
+    region: "Madhya Pradesh",
+    rating: 5.0,
+    stock: 67,
+    organic: true,
+    trending: true,
+    image:
+      "https://images.unsplash.com/photo-1587049352846-4a222e784046?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 6,
+    name: "Turmeric Powder",
+    category: "Spices",
+    price: 150,
+    unit: "kg",
+    seller: "Spice Route",
+    region: "Tamil Nadu",
+    rating: 4.8,
+    stock: 189,
+    organic: true,
+    trending: false,
+    image:
+      "https://images.unsplash.com/photo-1615485290382-441e4d0c9cb5?auto=format&fit=crop&q=80&w=400",
+  },
+];
+
+export const COLLECTIVES: Collective[] = [
+  {
+    id: 1,
+    name: "Anjali Farms Collective",
+    region: "Kerala",
+    items: 42,
+    specialty: "Spices & Oils",
+    rating: 4.9,
+    members: 156,
+    image:
+      "https://images.unsplash.com/photo-1590674000582-029451276816?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 2,
+    name: "Durga Women's Group",
+    region: "Andhra",
+    items: 15,
+    specialty: "Pickles & Preserves",
+    rating: 4.8,
+    members: 89,
+    image:
+      "https://images.unsplash.com/photo-1566384842113-ad897aac7241?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 3,
+    name: "Himalayan Artisans",
+    region: "Himachal",
+    items: 28,
+    specialty: "Hand-knit Textiles",
+    rating: 5.0,
+    members: 234,
+    image:
+      "https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&q=80&w=400",
+  },
+  {
+    id: 4,
+    name: "Forest Collective",
+    region: "Madhya Pradesh",
+    items: 67,
+    specialty: "Wild Honey & Herbs",
+    rating: 4.9,
+    members: 178,
+    image:
+      "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&q=80&w=400",
+  },
+];
